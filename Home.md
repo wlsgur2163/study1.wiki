@@ -12,4 +12,6 @@
 * 용어2
   * 용어 2-1
 # 문서링크
-[Test](https://github.com/wlsgur2163/study1
+[Test](https://github.com/wlsgur2163/study1)
+[미생성 문서1](https://github.com/wlsgur2163/study1/wiki/미생성)
+[[미생성 문서2]]
